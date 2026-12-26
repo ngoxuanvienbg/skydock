@@ -1,0 +1,16 @@
+Package: com.skydock.cardockhide
+Version: 1.0-1
+Architecture: iphoneos-arm64
+Maintainer: Sky
+Installed-Size: 252
+Depends: mobilesubstrate
+Filename: debs/com.skydock.cardockhide_1.0-1_iphoneos-arm64.deb
+Size: 28986
+MD5sum: e82b977dd5f1ce046d5e577d6b470f9d
+SHA1: 6a4edb18499a395d845776340256ab7cf35632e4
+SHA256: 7332b598f52ff39e02f3e0a69462d2969ca9d8c5af309db81586ffef04aadffc
+Section: Tweaks
+Description: Floating button on CarPlay that hides/shows the app dock for full-screen apps.
+Author: Sky
+Name: CarDock Hide
+

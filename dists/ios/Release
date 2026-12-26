@@ -1,0 +1,20 @@
+Origin: SkyDock
+Label: SkyDock Repository
+Suite: ios
+Codename: ios
+Version: 1.0
+Architectures: iphoneos-arm64
+Components: main
+Description: SkyDock iOS Jailbreak Tweaks Repository
+
+MD5Sum:
+ f413c71660a2680c5f9b77b11bc2d9bb 515 main/binary-iphoneos-arm64/Packages
+ c80697f67a4f42c970bff2bd286c5d94 382 main/binary-iphoneos-arm64/Packages.gz
+
+SHA1:
+ 75e2c7d9ad5a5d5387ff762009bede6371961eee 515 main/binary-iphoneos-arm64/Packages
+ f495b409570bf9c2fc123601e3ee22c51de8e821 382 main/binary-iphoneos-arm64/Packages.gz
+
+SHA256:
+ 33d653d7427fc5173a8b45b891f610d0c962e9d0060125e119e503de96cf4b94 515 main/binary-iphoneos-arm64/Packages
+ 8514245149dfa6e13d435fb7d531b73f85c0ae4dd0213ff86fa54b1ea5f5f14d 382 main/binary-iphoneos-arm64/Packages.gz
